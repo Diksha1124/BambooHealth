@@ -1,5 +1,5 @@
 # spring18_BambooMobileHealth
-Visual Interfaces for Mobile Devices project for Spring 2018 Team : Bamboo Mobile Health
+Visual Interfaces for Mobile Devices Bamboo Mobile Health
 
 
 This is the repository for web app and mobile app that was developed for 'Bamboo Mobile Health' as pilot app. 
